@@ -7,6 +7,7 @@
 </a>
 
 <p>
+  <a href="https://lmanuxx.github.io"><img src="https://img.shields.io/badge/Website-lmanuxx.github.io-3fb6c8?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Website: lmanuxx.github.io" /></a>
   <a href="https://www.linkedin.com/in/manuel-neto-romero/"><img src="https://img.shields.io/badge/LinkedIn-Manuel%20Neto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://lmanuxx.github.io/small-lm-on-a-budget/"><img src="https://img.shields.io/badge/Book-From%20zero%20to%20training%20an%20LLM-2c5364?style=for-the-badge&logo=mdbook&logoColor=white" alt="Book: from zero to training an LLM" /></a>
 </p>
